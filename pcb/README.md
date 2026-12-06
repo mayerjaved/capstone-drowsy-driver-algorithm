@@ -24,12 +24,12 @@ All four copper layers (red: top, yellow/orange: inner, blue: bottom):
 |---|---|
 | Compute | Raspberry Pi CM4 (Module1), Hirose DF40 board-to-board connectors |
 | Power | 12 V DC jack (J2) → AP64501 5 A synchronous buck (U2, L1) to 5 V; CM4 supplies 3.3 V |
-| Driver camera | MIPI CSI-2 15-pin FFC (J4), and a USB camera port (J11) with an RT9742 current-limited power switch (U3) and TPD2EUSB30 ESD protection (U1) |
-| Storage | microSD card slot (J1) for CM4 Lite modules |
-| Audio alert | MAX98357A I2S class-D amplifier (U7) + speaker (J3), plus a buzzer (LS2) |
+| Driver camera | MIPI CSI-2 15-pin FFC (J4), and a 4-pin USB 2.0 port for a USB camera (J11) with TPD2EUSB30 ESD protection (U1) next to the connector |
+| Storage | microSD card slot (J1) for CM4 Lite modules, with an RT9742 power switch (U3) the CM4 uses to power the card |
+| Audio alert | MAX98357A I2S class-D amplifier (U7) + speaker connector (J5), plus a 12 V buzzer (LS2) switched by a PC817 optocoupler (U5) with a volume trim pot (VR1) |
 | Microphone | SPH0645LM4H I2S MEMS microphone (MK2) |
 | GPS | Quectel L86-M33 module (U4) with chip antenna (AE1) and matching network (L2, C14) |
-| Controls / misc | Opto-isolated switch input (U5 PC817), DIP switch (SW1), trim pot (VR1), fan header |
+| Controls / misc | On/off switch input (SW1), 5 V fan header (J6) |
 
 USB 2.0 and the CSI-2 data and clock lanes are routed as differential pairs, with length-tuning meanders.
 
